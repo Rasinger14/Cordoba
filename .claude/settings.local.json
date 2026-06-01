@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx --version)",
+      "Bash(git --version)",
+      "Bash(git -C \"c:\\\\Users\\\\jasmi\\\\Downloads\\\\timeline-portfolio\\\\timeline-portfolio\" status)"
+    ]
+  }
+}
